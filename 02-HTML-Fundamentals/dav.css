@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(173, 183, 173);
+    position: relative;
+}
+
+.list,
+li {
+    list-style: none;
+    margin-left: 20px;
+    padding: 10px 40px;
+    /* display: inline-block; */
+}
+
+
+a:link {
+    text-decoration: none;
+    color: #1098ad;
+
+}
+
+a:active {
+    color: #1098ad;
+}
+
+a:hover {
+    color: #1098ad;
+    background-color: black;
+    text-decoration: underline;
+}
+
+a:visited {
+    color: #1098ad;
+}
+
+
+a {
+    margin-right: 30px;
+    display: inline-block;
+    margin-top: 10px;
+    padding-left: 10px;
+
+}
+
+
+a:last-child {
+    margin-right: 0;
+    padding-left: 0;
+}
+
+nav {
+    text-align: end;
+}
+
+.post-header,
+p,
+h2,
+img {
+    margin-bottom: 5px;
+    padding: 10px;
+    position: relative;
+
+}
+
+.button {
+    position: absolute;
+    bottom: 0;
+    left: 500px;
+    font-size: 20px;
+    cursor: pointer;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+p::first-letter {
+    color: blueviolet;
+}
+
+h2::before {
+    content: "hp laptop";
+    background-color: #1098ad;
+
+    bottom: 30px;
+    left: 25px;
+    padding: 5px 10px;
+    display: inline-block;
+    position: relative;
+}
+
+
+.bod {
+    border: 4mm ridge rgba(211, 220, 50, .6);
+    padding: 0;
+    margin: 0;
+    /* position: absolute; */
+    top: 30px;
+    left: 150px;
+}
+
+.containers {
+    background-color: black;
+    display: inline-block;
+    /* margin: px 10px; */
+    width: 30px;
+    height: 30px;
+
+}
+
+.by {
+
+    background-color: #1098ad;
+
+}
+
+.bf {
+    background-color: #0a8a4c;
+
+}
+
+.box {
+    background-color: #42189d;
+
+}
+
+footer {
+    /* display: inline-block; */
+    margin-bottom: 20px;
+}
